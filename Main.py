@@ -45,7 +45,6 @@ else:
 #score out of 5 questions, times 100 to get percentage.
 percentage=score/5*100
 print("Your score is:", score, "out of 5")
-print("Your percentage is:", percentage, "%")
 if percentage==100:
     print("You got a perfect score of 100%!")
 #80% or more counts as a pass.
