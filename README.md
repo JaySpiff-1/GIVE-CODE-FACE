@@ -149,7 +149,7 @@ Bad Input Test
 -5 for bits, other 4 right
 Expected:
 error message, then 80.0%, passed
-I pasted my code on Claude AI and told it to add black and red color design to the app. Here is the link to the code:
+I pasted my code on LOVABLE AI and told it to add black and red color design to the app. Here is the link to the code:
 https://lovable.dev/projects/9caa435b-0f3b-4fa6-ae1f-710fd8321a70?magic_link=mc_1fa9733e-4816-4c24-9ade-2f9e73bfecf8
 The quiz game has been made and after it was tested, i gave it a prompt to add black and red color design to the app then i also prompted the lovable AI that when i get an answer right it should flawless victory and when i fail a question like a thunder buzz.
 PART 3
